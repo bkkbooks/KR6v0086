@@ -1,0 +1,120 @@
+canonical_identifier: bkk:krp/KR6v0086/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0086/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 日本佛教目錄學的形成——以《東域傳燈錄》為中心
+  identifiers:
+    krp: KR6v0086
+    cbeta: ZW07n0066
+    cbeta_old_id: ZW07n0066
+    authorityid: CA0008485
+    json_key: ZW0066
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW07/ZW07n0066.xml
+    old_id: ZW07n0066
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0086_000-ZW.yaml, hash: 'sha256:845d1fc9ed085405cdab7954f905e028d11d02c02ed54c777aeb9c835e7c01ee'}
+  - {seq: 1, filename: KR6v0086_001-ZW.yaml, hash: 'sha256:ecae392dc7b6e4a31870dd1ebc5cc8389d45aef9e3be5499a4062912fb61c19f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0086_000-ZW.markers.yaml, hash: 'sha256:c523e219496654ada65f7d509a21c50923881967acd4a194c23c8d700f6ed8ee'}
+  - {seq: 1, role: markers, filename: assets/KR6v0086_001-ZW.markers.yaml, hash: 'sha256:04cb831d1025d0acf7ff5e9e920a64a649e47138bc4ad6265862d37cfa8aafed'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 8863
+  label: '日本佛教目錄學的形成
+
+    ——以《東域傳燈目錄》為中心'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 一、關於研究史
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-2
+    span:
+    - body
+    - 754
+    - 754
+  label: 二、關於傳本
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-3
+    span:
+    - body
+    - 2767
+    - 2767
+  label: 三、佛教目錄學的發展與《東域錄》的地位
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-4
+    span:
+    - body
+    - 4950
+    - 4950
+  label: 四、《東域錄》的內容與特徵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-5
+    span:
+    - body
+    - 4960
+    - 4960
+  label: 1、概觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-6
+    span:
+    - body
+    - 6100
+    - 6100
+  label: 2、所收典籍的排列
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-7
+    span:
+    - body
+    - 7844
+    - 7844
+  label: 3、與其他目錄的比較
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0086_ZW_001-mulu-8
+    span:
+    - body
+    - 8808
+    - 8808
+  label: 作者附記
+  type: mulu
+  level: 1
+hash: sha256:a95d9c59233a690721dbf104ef5a67f8af628d4c08bc4cad4932f7d1288f396a

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0086/zw/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 日本佛教目錄學的形成——以《東域傳燈錄》為中心
+  edition:
+    short: zw
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW07/ZW07n0066.xml
+    old_id: ZW07n0066
+hash: sha256:845d1fc9ed085405cdab7954f905e028d11d02c02ed54c777aeb9c835e7c01ee
