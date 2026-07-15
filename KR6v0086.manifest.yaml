@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0086/v1
 canonical_location: https://kanripo.org/bkk/KR6v0086/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 日本佛教目錄學的形成——以《東域傳燈錄》為中心
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0086_000.yaml, hash: 'sha256:845d1fc9ed085405cdab7954f905e028d11d02c02ed54c777aeb9c835e7c01ee'}
-  - {seq: 1, filename: KR6v0086_001.yaml, hash: 'sha256:ecae392dc7b6e4a31870dd1ebc5cc8389d45aef9e3be5499a4062912fb61c19f'}
+  - {seq: 1, filename: KR6v0086_001.yaml, hash: 'sha256:c02f94941ba783bebb5e4d54fc099ab1cd184ac9c0818645973a8c67805a878b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0086_000.markers.yaml, hash: 'sha256:95690757463eeca42a2774f403c1c59e41cfa42356f667a02d53602885c26b3f'}
-  - {seq: 1, role: markers, filename: assets/KR6v0086_001.markers.yaml, hash: 'sha256:fabccb0fe099f641512dc1d7dea8b20f1d179504a8bc63826dd9462c10d5aa6e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0086_001.markers.yaml, hash: 'sha256:c056c6666349ead1ccfc07c8ad40f73371c76d52b67280475d08e4ee24322ff7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -119,4 +119,7 @@ table_of_contents:
   label: 作者附記
   type: mulu
   level: 1
-hash: sha256:5621bca390c7a66637a0d0b2e24095fdc01e5dfc963bdafb6593072eb2ba3706
+hash: sha256:ad7e9668d4f679e1d8d3fd412e873ccbc775e76746249e3d8b591e59f4c45801
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
